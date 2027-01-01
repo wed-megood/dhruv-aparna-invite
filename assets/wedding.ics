@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dhruv and Aparna//Wedding//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:sagan@dhruv-aparna-wedding
+DTSTAMP:20270101T000000Z
+DTSTART:20270127T133000Z
+DTEND:20270127T163000Z
+SUMMARY:Dhruv & Aparna | Sagan
+LOCATION:Mithas Forever\, Near IOC Petrol Pump\, Softa\, Haryana 121004
+DESCRIPTION:Directions: https://maps.app.goo.gl/CKm5BzwbUvrY8xnA8
+END:VEVENT
+BEGIN:VEVENT
+UID:haldi@dhruv-aparna-wedding
+DTSTAMP:20270101T000000Z
+DTSTART:20270201T063000Z
+DTEND:20270201T103000Z
+SUMMARY:Dhruv & Aparna | Haldi Carnival
+LOCATION:Poolside\, The Grand Aurra\, Sikri\, along Delhi-Mathura Road (N
+ H-2)\, Faridabad\, Haryana
+DESCRIPTION:Directions: https://maps.app.goo.gl/qxCpoakzNasqBriE8
+END:VEVENT
+BEGIN:VEVENT
+UID:sangeet@dhruv-aparna-wedding
+DTSTAMP:20270101T000000Z
+DTSTART:20270201T143000Z
+DTEND:20270201T183000Z
+SUMMARY:Dhruv & Aparna | Mehendi & Sangeet
+LOCATION:Glass House\, The Grand Aurra\, Sikri\, along Delhi-Mathura Road
+  (NH-2)\, Faridabad\, Haryana
+DESCRIPTION:Directions: https://maps.app.goo.gl/qxCpoakzNasqBriE8
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding@dhruv-aparna-wedding
+DTSTAMP:20270101T000000Z
+DTSTART:20270202T143000Z
+DTEND:20270202T183000Z
+SUMMARY:Dhruv & Aparna | The Wedding
+LOCATION:Rose Banquet\, The Grand Aurra\, Sikri\, along Delhi-Mathura Roa
+ d (NH-2)\, Faridabad\, Haryana
+DESCRIPTION:Directions: https://maps.app.goo.gl/qxCpoakzNasqBriE8
+END:VEVENT
+END:VCALENDAR
