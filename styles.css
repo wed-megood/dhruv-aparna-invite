@@ -1,0 +1,192 @@
+/* ===== FONTS (stored in assets/fonts, no internet service needed) ===== */
+@font-face{font-family:Cormorant;src:url(../assets/fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Cormorant;src:url(../assets/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Cormorant;src:url(../assets/fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Cormorant;src:url(../assets/fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:Mulish;src:url(../assets/fonts/mulish-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Mulish;src:url(../assets/fonts/mulish-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Mulish;src:url(../assets/fonts/mulish-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Tiro;src:url(../assets/fonts/tiro-devanagari-hindi-devanagari-400-normal.woff2) format("woff2");font-display:swap}
+
+@font-face{font-family:Marcellus;src:url(../assets/fonts/marcellus-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:'Great Vibes';src:url(../assets/fonts/great-vibes-latin-400-normal.woff2) format("woff2");font-display:swap}
+
+/* ===== COLOURS: change them here ===== */
+:root{
+  --beige:#e9dcc8; --terracotta:#b96e4b; --rust:#8a3622; --ivory:#f7f0e6;
+  --brown:#49372e; --soft:#6a5448; --gold:#a57e48; --line:#d6bfa2;
+  --serif:Cormorant,Georgia,serif; --display:Marcellus,Cormorant,Georgia,serif; --script:'Great Vibes',cursive; --sans:Mulish,system-ui,Arial,sans-serif;
+}
+
+/* ===== BASE ===== */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--beige);color:var(--brown);font:1rem/1.65 var(--sans);overflow-x:hidden}
+img{display:block;max-width:100%}
+figure,p,h1,h2,h3{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--rust);line-height:1.12}
+h2{font-size:clamp(2.1rem,6vw,3.2rem)}
+[hidden]{display:none!important}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+.section--rust a:focus-visible{outline-color:#fff}
+.skip-link{position:absolute;left:12px;top:-80px;background:var(--ivory);padding:10px 14px;z-index:30}
+.skip-link:focus{top:12px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+.center{text-align:center}
+.eyebrow{font:700 .72rem/1.6 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--rust)}
+.section{padding:clamp(60px,9vw,104px) 0}
+.section--ivory{background:var(--ivory)}
+.section-head{text-align:center;max-width:600px;margin:0 auto 38px}
+.section-head p{color:var(--soft)}
+.section-head .eyebrow{color:var(--rust);margin-bottom:6px}
+.lead{font:500 clamp(1.3rem,3.4vw,1.55rem)/1.5 var(--serif);color:var(--soft);max-width:30em}
+.signoff{font:italic 500 1.9rem var(--serif);color:var(--rust);margin-top:22px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border:1px solid var(--rust);border-radius:3px;color:var(--rust);font:700 .84rem var(--sans);letter-spacing:.03em;text-decoration:none;text-align:center;transition:background .25s,color .25s}
+.btn:hover,.btn--solid{background:var(--rust);color:#fff}
+.btn--solid:hover{background:#6d2919}
+.btn--light{border-color:#f1dcc0;color:#fff}
+.btn--light:hover{background:var(--ivory);color:var(--rust)}
+.text-link{display:inline-flex;align-items:center;min-height:44px;color:var(--rust);font-weight:600;font-size:.86rem;text-underline-offset:4px}
+
+/* ===== HERO ===== */
+.hero{position:relative;padding:34px 0 40px;background:radial-gradient(circle at 50% 12%,#f8f0e4,#e9dcc8 62%)}
+.hero-grid{display:grid;gap:30px;justify-items:center;text-align:center}
+.shlok{font:1.15rem/1.8 Tiro,serif;color:var(--rust)}
+.hero .eyebrow{margin-top:8px;font-size:.66rem;letter-spacing:.17em}
+.hero h1{margin:14px 0 10px;font-size:clamp(3.7rem,19vw,6rem);line-height:.86;text-transform:uppercase;letter-spacing:.06em}
+.hero h1 span,.hero h1 em{display:block}
+.hero h1 span{font-size:.82em}
+.hero h1 em{font-size:.48em;color:var(--gold);text-transform:none;margin:2px 0}
+.hero-date{font:600 clamp(1.5rem,6vw,2rem) var(--serif);color:var(--brown)}
+.hero-place{font:700 .72rem var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+.hero-cta{display:none;margin-top:28px}
+
+/* Rajasthani window frame around the main photo */
+.jharokha{position:relative;width:min(440px,100%);aspect-ratio:400/520;filter:drop-shadow(0 18px 28px rgba(74,40,24,.18))}
+.jharokha img{position:absolute;inset:3.2% 3.5% 0;width:93%;height:96.8%;object-fit:cover;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='6 6 388 514' preserveAspectRatio='none'%3E%3Cpath d='M6 520V190C6 150 30 142 46 128C46 96 74 78 112 76C126 46 172 40 200 6C228 40 274 46 288 76C326 78 354 96 354 128C370 142 394 150 394 190V520Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='6 6 388 514' preserveAspectRatio='none'%3E%3Cpath d='M6 520V190C6 150 30 142 46 128C46 96 74 78 112 76C126 46 172 40 200 6C228 40 274 46 288 76C326 78 354 96 354 128C370 142 394 150 394 190V520Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.jharokha-line{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--gold);stroke-width:1.6}
+
+/* Toran: hanging garland border */
+.toran{height:26px;background:
+  radial-gradient(circle at 50% 0,transparent 15px,var(--terracotta) 16px 17px,transparent 18px) 0 0/34px 26px repeat-x,
+  radial-gradient(circle at 50% 21px,var(--gold) 3px,transparent 4px) 17px 0/34px 26px repeat-x,
+  var(--ivory);border-top:3px double var(--terracotta)}
+.toran--end{background-color:var(--beige)}
+
+/* ===== PHOTO ARCHES + ANNOUNCEMENT ===== */
+.arched{width:min(400px,100%);margin-inline:auto;padding:9px;border:1px solid var(--gold);border-radius:999px 999px 6px 6px}
+.arched img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 2px 2px}
+.announce{display:grid;gap:36px;text-align:center}
+.announce-copy .lead{margin:18px auto 0}
+.announce-copy h2{margin-top:8px}
+
+/* ===== SAVE THE DATE ===== */
+.section--rust{background:var(--rust) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' fill='none' stroke='%23fff' stroke-opacity='.07'%3E%3Cpath d='M24 4q6 14 20 20-14 6-20 20-6-14-20-20 14-6 20-20z'/%3E%3C/svg%3E");color:#fbeee0}
+.section--rust h2,.section--rust .eyebrow{color:#fff}
+.section--rust h2{margin:6px 0 4px}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:520px;margin:28px auto}
+.countdown div{background:var(--ivory);color:var(--brown);border-radius:999px 999px 5px 5px;padding:20px 2px 10px;outline:1px solid #d9b27d;outline-offset:3px}
+.countdown b{display:block;font:600 clamp(1.8rem,8vw,2.8rem)/1.1 var(--serif);color:var(--rust);font-variant-numeric:lining-nums tabular-nums}
+.countdown span{font:700 .6rem var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.date-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+
+/* ===== EVENT CARDS ===== */
+.events{display:grid;gap:18px;max-width:900px;margin:auto}
+.event{--accent:var(--terracotta);background:#fffaf3;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:4px;padding:22px 20px 16px;display:flex;flex-direction:column}
+.event--haldi{--accent:#d59a1c}
+.event--sangeet{--accent:#56704a}
+.event--wedding{--accent:var(--rust)}
+.event-top{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.date-arch{flex:none;width:62px;height:76px;border:1px solid var(--accent);border-radius:999px 999px 3px 3px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:7px}
+.date-arch b{font:600 1.9rem/1 var(--serif);color:var(--rust);font-variant-numeric:lining-nums}
+.date-arch span{font:700 .62rem var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.event-icon{width:28px;height:28px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.event h3{font-size:1.85rem}
+.event-when{font:600 1.22rem/1.4 var(--serif)}
+.venue{font-weight:700;margin-top:12px}
+.address{color:var(--soft);font-size:.92rem;margin-bottom:16px}
+.event-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;margin-top:auto}
+
+/* ===== FAMILIES ===== */
+.invite-card{max-width:760px;margin:auto;text-align:center;padding:44px 20px;border:1px solid var(--gold);outline:1px solid var(--line);outline-offset:7px;border-radius:120px 120px 6px 6px;background:#fffaf3}
+.invite-card h2{margin:8px 0 30px}
+.families{display:grid;gap:18px}
+.families h3{font-size:2rem}
+.family-role{font:700 .66rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.family-of{font:italic 500 1.15rem var(--serif);color:var(--soft)}
+.parents{font:600 1.4rem/1.35 var(--serif)}
+.family-sep{color:var(--gold);align-self:center}
+
+/* ===== CONTACTS ===== */
+.contacts{list-style:none;padding:0;margin:0 auto;max-width:640px;border-top:1px solid var(--line)}
+.contacts li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:18px 2px;border-bottom:1px solid var(--line)}
+.contacts h3{font-size:1.55rem}
+.contacts p{font-size:.86rem;color:var(--soft)}
+.contact-actions{display:flex;gap:8px}
+.contact-actions .btn{min-width:76px;padding-inline:14px}
+
+/* ===== CLOSING ===== */
+.arched--wide{width:min(520px,100%);margin-bottom:34px}
+.arched--wide img{aspect-ratio:1/1.05}
+.closing .lead{margin:14px auto 0}
+.closing .hero-place{margin-top:8px}
+.closing{padding-bottom:120px}
+
+/* ===== FALLING PETALS ===== */
+.petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:15}
+.petal{position:absolute;top:-24px;animation:fall linear infinite}
+.petal i{display:block;width:100%;height:100%;border-radius:80% 10% 80% 10%;animation:sway ease-in-out infinite alternate}
+@keyframes fall{to{transform:translate3d(0,calc(100vh + 48px),0)}}
+@keyframes sway{from{transform:translateX(-18px) rotate(-40deg)}to{transform:translateX(18px) rotate(140deg) rotateY(60deg)}}
+
+/* ===== GENTLE SCROLL REVEAL ===== */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.is-visible{opacity:1;transform:none}
+
+/* ===== TABLET AND UP ===== */
+@media (min-width:720px){
+  .events{grid-template-columns:1fr 1fr}
+  .families{grid-template-columns:1fr auto 1fr}
+  .announce{grid-template-columns:1fr 1fr;align-items:center;gap:60px;text-align:left}
+  .announce-copy .lead{margin-inline:0}
+  .hero-cta{display:inline-flex}
+}
+@media (min-width:860px){
+  .hero{min-height:min(100vh,860px);min-height:min(100svh,860px);display:flex;align-items:center}
+  .hero-grid{grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+  .hero h1{font-size:clamp(5rem,8.4vw,7rem)}
+  .jharokha{width:min(470px,100%,calc((100vh - 90px) * .77))}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1,h2,h3,.date-arch b,.countdown b,.hero-date{font-family:var(--display);font-weight:400}
+h2{font-size:clamp(1.9rem,5.4vw,2.8rem);line-height:1.22}
+.hero h1{font-family:var(--script);text-transform:none;letter-spacing:0;font-size:clamp(4.4rem,23vw,7rem);line-height:1.02;margin:10px 0 4px}
+.hero h1 span{font-size:1em}
+.hero h1 em{font:400 .42em/1 var(--script)}
+.signoff{font:400 2.4rem var(--script)}
+.vivah{font:400 .95rem var(--display);letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.event h3{font-size:1.6rem}
+.families h3{font-size:1.75rem}
+.event-line{font:italic 500 1.18rem/1.35 var(--serif);color:var(--soft);margin-bottom:10px}
+.closing{padding-bottom:clamp(60px,9vw,104px)}
+@media (min-width:860px){.hero h1{font-size:clamp(5.5rem,9vw,8rem)}}
+
+/* Marigold strings swaying at the top of the opening screen */
+.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:30px;transform-origin:top;animation:toran 5s ease-in-out infinite alternate;
+  background:radial-gradient(circle,#e8941a 5px,transparent 6px) 0 0/22px 14px repeat-x,
+             radial-gradient(circle,#f2b52c 4px,transparent 5px) 11px 12px/44px 12px repeat-x,
+             radial-gradient(circle,#b23a2a 3px,transparent 4px) 33px 20px/44px 10px repeat-x}
+@keyframes toran{from{transform:skewX(-6deg)}to{transform:skewX(6deg)}}
+@media (prefers-reduced-motion:reduce){.petals{display:none}.hero::before{animation:none}}
+
+/* Clear numerals for dates and the countdown */
+.date-arch b,.countdown b,.hero-date,#date-title{font-family:var(--serif);font-weight:600;font-variant-numeric:lining-nums}
