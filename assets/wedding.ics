@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dhruv and Aparna//Wedding//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding@dhruv-aparna-wedding
+DTSTAMP:20270101T000000Z
+DTSTART:20270202T143000Z
+DTEND:20270202T183000Z
+SUMMARY:Dhruv & Aparna | The Wedding
+LOCATION:Rose Banquet\, The Grand Aurra\, Sikri\, along Delhi-Mathura Roa
+ d (NH-2)\, Faridabad\, Haryana
+DESCRIPTION:Directions: https://maps.app.goo.gl/qxCpoakzNasqBriE8
+END:VEVENT
+END:VCALENDAR
